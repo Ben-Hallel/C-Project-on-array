@@ -108,6 +108,46 @@ cout<<"The sum of the ages is : " << sum << endl;
 average = sum/length;
 
 cout<<"The average of the ages is: "<< average<<endl;
+cout<<"================================================================================================"<<endl;
+// swapping elemnts  in  an array
+
+int hoursWorked[] = {20, 12, 8, 7, 14, 15};
+int size = sizeof(hoursWorked)/sizeof(hoursWorked[0]);
+
+hoursWorked[0]; // int index[0] = 20;
+hoursWorked[3]; // int index[3] = 7; can also be used 
+
+swap(hoursWorked[0]  ,  hoursWorked[3]); // this will become swap(index[0] , index[3]);
+
+for(int i = 0; i< size; i++){
+    cout << hoursWorked[i] << endl;
+}
+// end of project
+
+cout<<"================================================================================================"<<endl;
+// arranging the elements or values in an array in smaller order of magnitude;
+
+int workersAge[] = { 24, 32, 28, 45, 59, 20, 32, 34, 39, 46};
+int n = sizeof(workersAge)/sizeof(workersAge[0]);
+
+for (int i = 0; i < n-1 ; i++){
+    for (int j = i + 1; j<n ; j++){
+        if(workersAge[i] > workersAge[j]){
+            //swap the elements
+
+            int temp = workersAge[i];
+            workersAge[i] = workersAge[j];
+            workersAge[j] =  temp;
+        
+        }        
+    }
+}
+
+// display of results
+cout <<"Arrays in ascending order"<<endl;
+for (int i = 0; i < n; i++){
+    cout<< workersAge[i]<<endl;
+}
 
 
 return 0;
